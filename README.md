@@ -42,67 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Compute Cloud@Customer & Roving Edge](https://oracle.com)**  
-
-  Rack-scale and ruggedized distributed edge cloud infrastructure bringing Oracle Cloud Infrastructure (OCI) compute, storage, and networking directly into customer datacenters and edge locations.
-
-
-
-- **[AWS Outposts & AWS Wavelength](https://amazon.com)**  
-
-  Fully managed AWS hardware and infrastructure extending native AWS compute, storage, and container services to on-premises facilities and 5G telecom carrier networks.
-
-
-
-- **[Microsoft Azure Stack Edge & Azure Local](https://microsoft.com)**  
-
-  Cloud-managed, ruggedized edge computing appliances with hardware GPU acceleration designed for local Kubernetes execution, AI inference, and edge-to-cloud data preprocessing.
-
-
-
-- **[Google Distributed Cloud (Edge & Hosted)](https://google.com)**  
-
-  Portfolio of managed software and hardware extending Google Cloud and GKE to retail stores, factory floors, telecom edge sites, and air-gapped sovereign environments.
-
-
-
-- **[Cloudflare Workers](https://cloudflare.com)**  
-
-  Global serverless edge compute platform executing JavaScript, TypeScript, Python, and WebAssembly inside lightweight V8 isolates across 300+ cities with zero cold starts.
-
-
-
-- **[Fastly Compute](https://fastly.com)**  
-
-  WebAssembly-based serverless edge computing environment running compiled Rust, Go, JavaScript, and C++ workloads across Fastly's high-speed global edge network.
-
-
-
-- **[Akamai Connected Cloud](https://akamai.com)**  
-
-  Massively distributed cloud and edge platform uniting core compute regions with thousands of global edge Points of Presence (PoPs) for ultra-low-latency application delivery.
-
-
-
-- **[Section.io (Edge Compute Platform)](https://section.io)**  
-
-  Developer-centric edge orchestration platform enabling teams to deploy Docker containers and reverse-proxy workloads across globally distributed PoPs dynamically.
-
-
-
-- **[StackPath (Edge Compute & Delivery Architecture)](https://stackpath.com)**  
-
-  Edge-focused cloud infrastructure model built around distributed edge VMs, containers, and Anycast traffic routing positioned close to end users.
-
-
-
-- **[Vapor IO (Kinetic Grid)](https://vapor.io)**  
-
-  Distributed edge colocation and interconnection platform deploying micro-modular datacenters at the metro edge for 5G, autonomous systems, and low-latency cloud workloads.
-
-
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Outposts & AWS Wavelength](https://amazon.com)** | Fully managed AWS hardware and infrastructure extending native AWS compute, storage, and container services to on-premises facilities and 5G telecom carrier networks. | Outposts: 3-year term commitment (hardware/capacity lease); Wavelength: On-demand EC2/EBS rates at a premium over standard AWS Regions | No free tier or free trial for Outposts/Wavelength; standard AWS Free Tier (12-month / Always Free) applies only to public AWS Regions | **\.92B** (Amazon 2025 revenue) |
+| **[Google Distributed Cloud (Edge & Hosted)](https://google.com)** | Portfolio of managed software and hardware extending Google Cloud and GKE to retail stores, factory floors, telecom edge sites, and air-gapped sovereign environments. | Custom enterprise quote (multi-year hardware/software commitment) | No free tier or trial for GDC Edge/Hosted; standard GCP \ 90-day trial credit applies only to multi-tenant public cloud | **\.84B** (Alphabet 2025 revenue) |
+| **[Microsoft Azure Stack Edge & Azure Local](https://microsoft.com)** | Cloud-managed, ruggedized edge computing appliances with hardware GPU acceleration designed for local Kubernetes execution, AI inference, and edge-to-cloud data preprocessing. | Azure Local: Monthly per-physical-core service fee; Stack Edge: Hardware-as-a-Service (HaaS) monthly subscription + Azure consumption | Azure Local: **60-day free trial** for host software & Windows Server guest subscriptions (waivable via Azure Hybrid Benefit); Stack Edge: No free appliance tier | **\.84B** (Microsoft FY2026 revenue) |
+| **[Oracle Compute Cloud@Customer & Roving Edge](https://oracle.com)** | Rack-scale and ruggedized distributed edge cloud infrastructure bringing Oracle Cloud Infrastructure (OCI) compute, storage, and networking directly into customer datacenters and edge locations. | Roving Edge: Daily device lease rate (requires Annual Commitment / Funded Allocation); Cloud@Customer: Enterprise subscription | No free tier for physical edge/on-prem hardware; OCI Always Free & 30-day \ trial apply only to public OCI regions | **\.36B** (Oracle FY2026 revenue) |
+| **[Akamai Connected Cloud](https://akamai.com)** | Massively distributed cloud and edge platform uniting core compute regions with thousands of global edge Points of Presence (PoPs) for ultra-low-latency application delivery. | **\/month** (Shared CPU Nanode 1 GB plan) | **\ free credit** valid for **60 days** (new accounts; requires payment method verification; excludes GPU plans) | **\.21B** (Akamai 2025 revenue) |
+| **[Cloudflare Workers](https://cloudflare.com)** | Global serverless edge compute platform executing JavaScript, TypeScript, Python, and WebAssembly inside lightweight V8 isolates across 300+ cities with zero cold starts. | **\/month** (Workers Paid plan: 10M requests/month, 30M CPU ms) | **Free forever:** 100,000 requests/day, 10 ms CPU time/invocation, 128 MB memory, up to 100 Worker scripts | **\.17B** (Cloudflare 2025 revenue) |
+| **[Fastly Compute](https://fastly.com)** | WebAssembly-based serverless edge computing environment running compiled Rust, Go, JavaScript, and C++ workloads across Fastly's high-speed global edge network. | Pay-as-you-go above free monthly allowances (region-dependent rates) | **Free forever:** 10M Compute requests/month, 1M CDN requests/month, 100 GB CDN bandwidth/month, 50 ms CPU time/execution | **\.0M** (Fastly 2025 revenue) |
+| **[Vapor IO (Kinetic Grid)](https://vapor.io)** | Distributed edge colocation and interconnection platform deploying micro-modular datacenters at the metro edge for 5G, autonomous systems, and low-latency cloud workloads. | Custom enterprise MSA / partner consumption pricing | No public free tier or self-serve trial; enterprise sales quote required | **~\** valuation (~\.6M est. annual revenue) |
+| **[Section.io (Edge Compute Platform)](https://section.io)** | Developer-centric edge orchestration platform enabling teams to deploy Docker containers and reverse-proxy workloads across globally distributed PoPs dynamically. | Tiered standard/enterprise plans (hundreds of \$/month) | **Free forever:** 1 Free Project per account (no SLAs or support; non-production/testing) | **Acquired by Webscale** (Oct 2023; ~\.7M total funding) |
+| **[StackPath (Edge Compute & Delivery Architecture)](https://stackpath.com)** | Edge-focused cloud infrastructure model built around distributed edge VMs, containers, and Anycast traffic routing positioned close to end users. | Discontinued (ceased operations June 2024) | Discontinued (no active free tier or trial) | **\** (Liquidated June 2024) |
 
 ## Open-Source GitHub Projects
 
